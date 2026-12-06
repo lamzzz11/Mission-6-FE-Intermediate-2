@@ -4243,6 +4243,22 @@ ul {
     margin-top: -8px;
   }
 
+  /* Kartu mobile horizontal: tombol aksi pindah ke bawah kartu */
+  .course-item {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .course-item__actions {
+    position: static;
+    justify-content: flex-end;
+  }
+
+  .course-item__btn {
+    border: 1px solid var(--color-border);
+    box-shadow: none;
+  }
+
   .course-form__grid {
     grid-template-columns: 1fr;
   }
